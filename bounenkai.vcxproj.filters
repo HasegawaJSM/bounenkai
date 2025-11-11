@@ -1,0 +1,194 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="ソース ファイル">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="リソース ファイル">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="ソース ファイル\Utility">
+      <UniqueIdentifier>{88b22770-edd2-402f-a485-41aa5322f4b4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\Utility\FPS">
+      <UniqueIdentifier>{ab2b5fdf-4eab-4572-b0fd-77cb0896f971}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\Scene">
+      <UniqueIdentifier>{3303ec80-4708-418f-987b-bed5bc0b6b0e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\Scene\Roulette">
+      <UniqueIdentifier>{8a16681a-d8b4-4170-9984-d06c3cd9202b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\Scene\Quiz">
+      <UniqueIdentifier>{4a8db7d6-5669-41e7-bc70-e6b42513a8b4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\Scene\ScoreDisclosure">
+      <UniqueIdentifier>{d1095be6-fad3-46d2-8196-6f62a451f167}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\BaseCore">
+      <UniqueIdentifier>{a79bc9c9-aacf-4193-a24f-842e63028e69}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\Scene\Quiz\Quiz">
+      <UniqueIdentifier>{8e3443eb-2133-4ab4-a2ec-579014517e1b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\Scene\Quiz\Item">
+      <UniqueIdentifier>{3fd1ac66-5076-43cf-9458-f6f32d5a9b34}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\Resource">
+      <UniqueIdentifier>{3ad5aa8a-f996-48f8-a8c5-9dca35e886db}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\Resource\Text">
+      <UniqueIdentifier>{5b0ff17c-0f7d-4b54-b065-1c24f1ed8363}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\Resource\Texture">
+      <UniqueIdentifier>{85a98e7b-2e1d-4757-817e-16b4a36e2fdc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\Folder">
+      <UniqueIdentifier>{51a72320-559e-4323-896f-2c4750599d71}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\ServiceLocator">
+      <UniqueIdentifier>{3852364c-0c91-41a2-ad1f-39956a734c3d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\Scene\ScoreDisclosure\Team">
+      <UniqueIdentifier>{bf6ab4b4-8319-446c-b375-e0bb668adbc2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\Folder\Text">
+      <UniqueIdentifier>{af3c14bf-d76c-48ff-96a2-3dfc0ce28022}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\Scene\Roulette\RouletteBox">
+      <UniqueIdentifier>{623be21e-df37-43b0-8046-a995669fd64c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\Scene\Roulette\RouletteBox\Roulette">
+      <UniqueIdentifier>{8fd1a0eb-3a1c-4be1-80d3-9acb1e5645e9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\Scene\Roulette\RouletteBox\Icon">
+      <UniqueIdentifier>{7b591115-7190-4976-8875-0dde49363f40}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\Scene\Roulette\RouletteBox\Roulette\State">
+      <UniqueIdentifier>{fbd81450-6fa1-435f-9ea3-cd4cbfdbfa6b}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="App.cpp">
+      <Filter>ソース ファイル\Utility</Filter>
+    </ClCompile>
+    <ClCompile Include="WinMain.cpp">
+      <Filter>ソース ファイル\Utility</Filter>
+    </ClCompile>
+    <ClCompile Include="FPSManager.cpp">
+      <Filter>ソース ファイル\Utility\FPS</Filter>
+    </ClCompile>
+    <ClCompile Include="SceneManager.cpp">
+      <Filter>ソース ファイル\Scene</Filter>
+    </ClCompile>
+    <ClCompile Include="RouletteScene.cpp">
+      <Filter>ソース ファイル\Scene\Roulette</Filter>
+    </ClCompile>
+    <ClCompile Include="Vector2.cpp">
+      <Filter>ソース ファイル\BaseCore</Filter>
+    </ClCompile>
+    <ClCompile Include="Roulette.cpp">
+      <Filter>ソース ファイル\Scene\Roulette\RouletteBox\Roulette</Filter>
+    </ClCompile>
+    <ClCompile Include="Rect.cpp">
+      <Filter>ソース ファイル\BaseCore</Filter>
+    </ClCompile>
+    <ClCompile Include="QuizScene.cpp">
+      <Filter>ソース ファイル\Scene\Quiz</Filter>
+    </ClCompile>
+    <ClCompile Include="Quiz.cpp">
+      <Filter>ソース ファイル\Scene\Quiz\Quiz</Filter>
+    </ClCompile>
+    <ClCompile Include="TextureContainer.cpp">
+      <Filter>ソース ファイル\Resource\Texture</Filter>
+    </ClCompile>
+    <ClCompile Include="TextUtility.cpp">
+      <Filter>ソース ファイル\Resource\Text</Filter>
+    </ClCompile>
+    <ClCompile Include="LoadFolder.cpp">
+      <Filter>ソース ファイル\Folder</Filter>
+    </ClCompile>
+    <ClCompile Include="ScoreDisclosureScene.cpp">
+      <Filter>ソース ファイル\Scene\ScoreDisclosure</Filter>
+    </ClCompile>
+    <ClCompile Include="TeamBox.cpp">
+      <Filter>ソース ファイル\Scene\ScoreDisclosure\Team</Filter>
+    </ClCompile>
+    <ClCompile Include="ScoreMemberIcon.cpp">
+      <Filter>ソース ファイル\Scene\ScoreDisclosure\Team</Filter>
+    </ClCompile>
+    <ClCompile Include="LoadText.cpp">
+      <Filter>ソース ファイル\Folder\Text</Filter>
+    </ClCompile>
+    <ClCompile Include="RouletteMemberIcon.cpp">
+      <Filter>ソース ファイル\Scene\Roulette\RouletteBox\Icon</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="App.h">
+      <Filter>ソース ファイル\Utility</Filter>
+    </ClInclude>
+    <ClInclude Include="FPSManager.h">
+      <Filter>ソース ファイル\Utility\FPS</Filter>
+    </ClInclude>
+    <ClInclude Include="SceneManager.h">
+      <Filter>ソース ファイル\Scene</Filter>
+    </ClInclude>
+    <ClInclude Include="IScene.h">
+      <Filter>ソース ファイル\Scene</Filter>
+    </ClInclude>
+    <ClInclude Include="RouletteScene.h">
+      <Filter>ソース ファイル\Scene\Roulette</Filter>
+    </ClInclude>
+    <ClInclude Include="Vector2.h">
+      <Filter>ソース ファイル\BaseCore</Filter>
+    </ClInclude>
+    <ClInclude Include="BaseCore.h">
+      <Filter>ソース ファイル\BaseCore</Filter>
+    </ClInclude>
+    <ClInclude Include="Roulette.h">
+      <Filter>ソース ファイル\Scene\Roulette\RouletteBox\Roulette</Filter>
+    </ClInclude>
+    <ClInclude Include="Rect.h">
+      <Filter>ソース ファイル\BaseCore</Filter>
+    </ClInclude>
+    <ClInclude Include="QuizScene.h">
+      <Filter>ソース ファイル\Scene\Quiz</Filter>
+    </ClInclude>
+    <ClInclude Include="Quiz.h">
+      <Filter>ソース ファイル\Scene\Quiz\Quiz</Filter>
+    </ClInclude>
+    <ClInclude Include="TextureContainer.h">
+      <Filter>ソース ファイル\Resource\Texture</Filter>
+    </ClInclude>
+    <ClInclude Include="TextUtility.h">
+      <Filter>ソース ファイル\Resource\Text</Filter>
+    </ClInclude>
+    <ClInclude Include="LoadFolder.h">
+      <Filter>ソース ファイル\Folder</Filter>
+    </ClInclude>
+    <ClInclude Include="ServiceLocator.h">
+      <Filter>ソース ファイル\ServiceLocator</Filter>
+    </ClInclude>
+    <ClInclude Include="ScoreDisclosureScene.h">
+      <Filter>ソース ファイル\Scene\ScoreDisclosure</Filter>
+    </ClInclude>
+    <ClInclude Include="TeamBox.h">
+      <Filter>ソース ファイル\Scene\ScoreDisclosure\Team</Filter>
+    </ClInclude>
+    <ClInclude Include="ScoreMemberIcon.h">
+      <Filter>ソース ファイル\Scene\ScoreDisclosure\Team</Filter>
+    </ClInclude>
+    <ClInclude Include="LoadText.h">
+      <Filter>ソース ファイル\Folder\Text</Filter>
+    </ClInclude>
+    <ClInclude Include="RouletteMemberIcon.h">
+      <Filter>ソース ファイル\Scene\Roulette\RouletteBox\Icon</Filter>
+    </ClInclude>
+    <ClInclude Include="Member.h">
+      <Filter>ソース ファイル\Scene\Roulette</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

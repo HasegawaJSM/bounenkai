@@ -1,0 +1,5 @@
+ほげ,2,ほげ1,FaceIcon,ほげ2,FaceIcon,
+ふが,3,ふが1,FaceIcon,ふが2,NoImage,ふが3,FaceIcon,
+ぴよ,2,ぴよ1,FaceIcon,ぴよ2,FaceIcon,
+ぴよ,2,ぴよ1,FaceIcon,ぴよ2,FaceIcon,
+ぴよ,2,ぴよ1,FaceIcon,ぴよ2,FaceIcon,
