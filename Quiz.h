@@ -4,6 +4,7 @@ class Quiz
 {
 private:
 	std::string quiz;
+	int quizDrawCount;
 
 public:
 	Quiz(std::string quiz);

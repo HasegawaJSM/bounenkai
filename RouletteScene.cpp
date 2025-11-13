@@ -61,14 +61,17 @@ void RouletteScene::CreateRoulettes() {
 	LoadText loadText;
 	std::string memberText = loadText.Load("Text/Member.txt");
 
-	const int rouletteNum = 5;
+	const int rouletteNum = 6;
 	for (int i = 0; i < rouletteNum; i++) {
 		int window_size_x, window_size_y;
 		GetWindowSize(&window_size_x, &window_size_y);
 
-		const float offsetSpace = 500;
+		const float offsetSpace = 1000;
 		const float rouletteWidth = window_size_x - offsetSpace;
-		std::shared_ptr<Roulette> roulette = std::make_unique<Roulette>(Vector2(rouletteWidth / (rouletteNum + 1) * (i + 1), 300));
+		float space =  rouletteWidth / (rouletteNum / 2);
+		float a = ((i < rouletteNum / 2 ? i : i - (rouletteNum / 2)) + 1);
+		Vector2 position{ offsetSpace /2 + space * a - (space / 2) ,window_size_y / 2 - (float)(i < rouletteNum / 2 ? 300 : - 50)};
+		std::shared_ptr<Roulette> roulette = std::make_unique<Roulette>(Vector2(position));
 
 		// ƒ`[ƒ€–¼
 		std::string teamNeme = textUtility.Strtok(memberText, ',');
@@ -87,13 +90,5 @@ void RouletteScene::CreateRoulettes() {
 
 		roulette->SetMembers(members);
 		this->roulettes.push_back(roulette);
-
-	}
-
-
-	for (auto roulette : this->roulettes) {
-
-
-
 	}
 }

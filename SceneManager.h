@@ -1,13 +1,18 @@
 #pragma once
 #include <string>
 #include <memory>
-#include <map>
+#include <vector>
 #include "IScene.h"
 
 class SceneManager
 {
 private:
-	std::map<std::string, std::shared_ptr<IScene>> scenes;
+	struct Scene {
+		std::string name;
+		std::shared_ptr<IScene> scene;
+	};
+
+	std::vector<Scene> scenes;
 	std::weak_ptr<IScene> currentScene;
 
 	bool pushRigh;

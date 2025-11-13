@@ -3,6 +3,7 @@
 
 TeamBox::TeamBox(Vector2 position) {
     this->position = position;
+    this->score = 0;
 
     memberIcon = std::make_unique<ScoreMemberIcon>();
     memberIcon->SetPosition(Vector2{ this->position.x ,this->position.y + memberIcon->GetIconSize()});
@@ -10,7 +11,7 @@ TeamBox::TeamBox(Vector2 position) {
 }
 
 void TeamBox::Initialize() {
-    this->score = 0;
+    this->isStartDraw = false;
 }
 
 void TeamBox::Update() {
@@ -42,8 +43,10 @@ void TeamBox::Render() {
     memberIcon->Render();
 
     // スコア
-    SetFontSize(30);
-    DrawFormatString(position.x, position.y + 175, GetColor(r, g, b), std::to_string(score).c_str());
+    if (this->isStartDraw) {
+        SetFontSize(30);
+        DrawFormatString(position.x, position.y + 175, GetColor(r, g, b), std::to_string(score).c_str());
+    }
 
     // チーム名
     SetFontSize(20);
@@ -56,4 +59,8 @@ void TeamBox::Release() {
 
 void TeamBox::SetScore(int score) {
     this->score = score;
+}
+
+void TeamBox::StartDraw() {
+    this->isStartDraw = true;
 }

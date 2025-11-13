@@ -20,6 +20,8 @@ private:
 
 	std::vector<std::shared_ptr<Member>> members;
 	std::vector<std::shared_ptr<RouletteMemberIcon>> memberIcons;
+	
+	std::string stopMemberName;
 
 	void CreateRoulette();
 	void ChangeState(STATE state) { this->state = state; }

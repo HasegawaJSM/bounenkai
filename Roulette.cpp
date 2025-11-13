@@ -12,6 +12,7 @@ Roulette::~Roulette(){
 
 void Roulette::Initialize(){
     this->spinCount = 0;
+    this->stopMemberName = "";
     this->ChangeState(STATE::SPIN);
 
     // 描画範囲を算出
@@ -35,11 +36,12 @@ void Roulette::Update(){
             Vector2 position;
             position.x = this->position.x;
             const float iconSize = memberIcon.lock()->GetIconSize();
-            position.y = this->position.y + (i * iconSize) + moveY;
-            
-            while (position.y >= this->position.y + iconSize * memberIcons.size()) {
-                position.y -= this->position.y ;
+            int total = iconSize * memberIcons.size();
+            position.y = this->position.y + ((int)(i * iconSize + moveY) % total);
+            if (position.y < this->position.y) {
+                position.y += total;
             }
+
             memberIcon.lock()->SetPosition(position);
          }
 
@@ -49,16 +51,25 @@ void Roulette::Update(){
              Vector2 position;
              position.x = this->position.x;
              const float iconSize = memberIcon.lock()->GetIconSize();
-             position.y = this->position.y + (i * iconSize) + moveY;
-             if ( (int)std::abs(moveY) % (int)iconSize <= spinSpeed) {
-                 position.y = this->position.y + (i * iconSize) + moveY - ((int)moveY % (int)iconSize);
-                 isStop = true;
+             int total = iconSize * memberIcons.size();
+             position.y = this->position.y + ((int)(i * iconSize + moveY) % total);
+             if (position.y < this->position.y) {
+                 position.y += total;
              }
+             
+             if (std::abs(position.y - this->position.y - iconSize) < spinSpeed) {
+                 position.y = this->position.y + iconSize;
+                 isStop = true;
+                 this->stopMemberName = members[i]->name;
 
-             while (position.y >= this->position.y + iconSize * memberIcons.size()) {
-                 position.y -= this->position.y;
+                 // 重なり防止のため、他のアイコンは描画範囲外に移動
+                 for (int index = 0; index < memberIcons.size(); index++) {
+                     if (i == index) continue;
+                     memberIcons[index]->SetPosition(Vector2(-iconSize,-iconSize));
+                 }
              }
              memberIcon.lock()->SetPosition(position);
+             if (isStop) break;
          }
     }
 
@@ -98,6 +109,16 @@ void Roulette::Render(){
     int window_size_x, window_size_y;
     GetWindowSize(&window_size_x, &window_size_y);
     SetDrawArea(0, 0, window_size_x, window_size_y);
+
+    // メンバー名
+    if (this->state == STATE::IDLE) {
+        SetFontSize(30);
+        DrawFormatString(position.x -45, position.y + 175, GetColor(r, g, b), this->stopMemberName.c_str());
+    }
+
+    // チーム名
+    SetFontSize(20);
+    DrawFormatString(position.x - 55, position.y + 225, GetColor(r, g, b), "○○チーム");
 }
 
 void Roulette::Release(){

@@ -3,3 +3,4 @@
 ぴよ,2,ぴよ1,FaceIcon,ぴよ2,FaceIcon,
 ぴよ,2,ぴよ1,FaceIcon,ぴよ2,FaceIcon,
 ぴよ,2,ぴよ1,FaceIcon,ぴよ2,FaceIcon,
+ぴよ,2,ぴよ1,FaceIcon,ぴよ2,FaceIcon,

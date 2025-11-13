@@ -7,7 +7,13 @@
 class ScoreDisclosureScene : public IScene
 {
 private:
+	bool pushLeft;
+	bool pushedLeft;
+
+	bool isDrawScores;
+	int drawScoresCount;
 	std::vector<std::shared_ptr<TeamBox>> teamBoxes;
+
 public:
 	ScoreDisclosureScene();
 	~ScoreDisclosureScene() override;

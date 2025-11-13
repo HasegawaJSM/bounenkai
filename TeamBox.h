@@ -9,6 +9,7 @@ class TeamBox
 	std::unique_ptr<ScoreMemberIcon> memberIcon;
 	std::string memberName;
 	int score;
+	bool isStartDraw;
 
 public:
 	TeamBox(Vector2 position);
@@ -19,4 +20,5 @@ public:
 	void Release();
 
 	void SetScore(int score);
+	void StartDraw();
 };
